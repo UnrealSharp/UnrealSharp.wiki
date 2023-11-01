@@ -14,4 +14,3 @@ public class MyClass : Actor
         
     }
 }
-}
