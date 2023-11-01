@@ -1,8 +1,8 @@
-## Make new types
+## Declare new types
 
 Making new types is straight-forward and follows the macro names for Unreal Engine's API.
 
-### Declare New Class
+### Class
 
 ```
 using UnrealSharp.Attributes;
@@ -20,7 +20,7 @@ public class MyClass : Actor
 }
 ```
 
-### Declare New Structs
+### Struct
 
 ```
 using UnrealSharp.Attributes;
@@ -34,7 +34,7 @@ public struct MyStruct
 }
 ```
 
-### Declare New Enums
+### Enum
 
 ```
 using UnrealSharp.Attributes;
