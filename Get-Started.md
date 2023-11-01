@@ -1,17 +1,17 @@
 ## Make classes
 
-```
-using UnrealSharp.Attributes;
-using UnrealSharp.Engine;
 
-namespace MyNameSpace;
+`using UnrealSharp.Attributes;`
+`using UnrealSharp.Engine;`
 
-[UClass]
-public class MyClass : Actor
-{
-    protected MyClass(IntPtr NativePointer) : base(NativePointer)
-    {
+`namespace MyNameSpace;`
+
+`[UClass]`
+`public class MyClass : Actor`
+`{`
+    `protected MyClass(IntPtr NativePointer) : base(NativePointer)`
+    `{`
         
-    }
-}```
+    `}`
+`}`
 
