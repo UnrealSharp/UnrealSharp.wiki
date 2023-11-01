@@ -1,6 +1,6 @@
 ## Declare new types
 
-Making new types is straight-forward and follows the macro names for Unreal Engine's API.
+Making new types is straight-forward and follows the macro names for Unreal Engine's C++ API.
 
 ### Class
 
