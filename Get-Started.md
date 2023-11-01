@@ -14,7 +14,7 @@ public class MyClass : Actor
     {
         
     }
-}```
+}
 
 Text outside of code
 
