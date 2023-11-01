@@ -1,14 +1,16 @@
 ## Make classes
 
-```[UClass()]
-public class MyActorFromManaged : UnrealSharp.GlueGenerator.MyTestActor
-{
-    protected MyActorFromManaged(IntPtr NativePointer) : base(NativePointer)
-    {
-    }
+```using UnrealSharp.Attributes;
+using UnrealSharp.Engine;
 
-    protected override bool ReactToHighNoon()
+namespace MyNameSpace;
+
+[UClass]
+public class MyClass : Actor
+{
+    protected MyClass(IntPtr NativePointer) : base(NativePointer)
     {
-        return base.ReactToHighNoon();
+        
     }
+}
 }```
